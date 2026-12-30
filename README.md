@@ -1,7 +1,6 @@
-# virtualization-resource-manager
-Case study: vCPU load balancing and memory management for KVM virtual machines (C, Linux, libvirt) — Georgia Tech MSCS project, source private per Honor Code
-
 # Virtualization Resource Manager
+
+Case study: vCPU load balancing and memory management for KVM virtual machines (C, Linux, libvirt) — Georgia Tech MSCS project, source private per Honor Code
 
 **CPU load balancing and memory management for KVM virtual machines** — a systems project in C on Linux, built with libvirt and KVM/QEMU.
 
